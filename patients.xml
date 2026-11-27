@@ -13,7 +13,7 @@
     <name>Daniel Reyes</name>
     <ward>General Medicine</ward>
   <!-- TODO 2: In one condition, use &amp; to display an ampersand safely. -->
-  <condition>Cough & mild shortness of breath</condition>
+  <condition>Cough &amp; mild shortness of breath</condition>
     <observation code="SpO2" unit="%">97</observation>
   </patient>
 </clinic>
